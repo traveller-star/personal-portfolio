@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f0f1a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent6" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d4aa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e94560;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="todoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e94560;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6b7a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="progressGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffbd2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffd700;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="doneGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4aa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00ffcc;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="350" fill="url(#bg6)"/>
+  <!-- Subtle grid -->
+  <g opacity="0.03" stroke="#00d4aa" stroke-width="0.5">
+    <line x1="0" y1="50" x2="600" y2="50"/>
+    <line x1="0" y1="120" x2="600" y2="120"/>
+    <line x1="0" y1="190" x2="600" y2="190"/>
+    <line x1="0" y1="260" x2="600" y2="260"/>
+    <line x1="0" y1="330" x2="600" y2="330"/>
+  </g>
+  <!-- Kanban Board -->
+  <g transform="translate(300, 175)">
+    <!-- Board background -->
+    <rect x="-260" y="-150" width="520" height="300" rx="16" fill="#0f0f1a" stroke="#2d2d4a" stroke-width="1.5"/>
+    <!-- Header -->
+    <rect x="-250" y="-140" width="500" height="50" rx="10" fill="#161625" stroke="#2d2d4a" stroke-width="1"/>
+    <text x="0" y="-108" font-family="Arial" font-size="18" font-weight="bold" fill="#00d4aa" text-anchor="middle">Project Alpha - Sprint 3</text>
+    <!-- Column 1: To Do -->
+    <g transform="translate(-220, -80)">
+      <rect x="0" y="0" width="160" height="240" rx="12" fill="#161625" stroke="#2d2d4a" stroke-width="1"/>
+      <text x="80" y="25" font-family="Arial" font-size="13" font-weight="bold" fill="#e94560" text-anchor="middle">BACKLOG</text>
+      <text x="80" y="45" font-family="Arial" font-size="11" fill="#6c757d" text-anchor="middle">5 tasks</text>
+      <!-- Task cards -->
+      <g>
+        <rect x="10" y="55" width="140" height="50" rx="8" fill="#1a1a2e" stroke="#e94560" stroke-width="1" opacity="0.8"/>
+        <text x="15" y="78" font-family="Arial" font-size="10" font-weight="bold" fill="#e9ecef">Set up CI/CD pipeline</text>
+        <text x="15" y="93" font-family="Arial" font-size="8" fill="#6c757d">#devops • High</text>
+        
+        <rect x="10" y="110" width="140" height="50" rx="8" fill="#1a1a2e" stroke="#e94560" stroke-width="1" opacity="0.8"/>
+        <text x="15" y="133" font-family="Arial" font-size="10" font-weight="bold" fill="#e9ecef">Design database schema</text>
+        <text x="15" y="148" font-family="Arial" font-size="8" fill="#6c757d">#backend • High</text>
+        
+        <rect x="10" y="165" width="140" height="50" rx="8" fill="#1a1a2e" stroke="#e94560" stroke-width="1" opacity="0.6"/>
+        <text x="15" y="188" font-family="Arial" font-size="10" font-weight="bold" fill="#e9ecef" opacity="0.7">Write unit tests</text>
+        <text x="15" y="203" font-family="Arial" font-size="8" fill="#6c757d">#testing • Med</text>
+      </g>
+    </g>
+    <!-- Column 2: In Progress -->
+    <g transform="translate(-40, -80)">
+      <rect x="0" y="0" width="160" height="240" rx="12" fill="#161625" stroke="#ffbd2e" stroke-width="1.5"/>
+      <text x="80" y="25" font-family="Arial" font-size="13" font-weight="bold" fill="#ffbd2e" text-anchor="middle">IN PROGRESS</text>
+      <text x="80" y="45" font-family="Arial" font-size="11" fill="#6c757d" text-anchor="middle">3 tasks</text>
+      <!-- Task cards -->
+      <g>
+        <rect x="10" y="55" width="140" height="60" rx="8" fill="#1a1a2e" stroke="#ffbd2e" stroke-width="1.5"/>
+        <text x="15" y="78" font-family="Arial" font-size="10" font-weight="bold" fill="#e9ecef">Implement user auth</text>
+        <text x="15" y="93" font-family="Arial" font-size="8" fill="#6c757d">#frontend • High</text>
+        <rect x="15" y="100" width="50" height="6" rx="3" fill="#2d2d4a"/>
+        <rect x="15" y="100" width="35" height="6" rx="3" fill="url(#progressGrad)"/>
+        <text x="110" y="105" font-family="Arial" font-size="9" fill="#ffbd2e">70%</text>
+        
+        <rect x="10" y="125" width="140" height="60" rx="8" fill="#1a1a2e" stroke="#ffbd2e" stroke-width="1.5"/>
+        <text x="15" y="148" font-family="Arial" font-size="10" font-weight="bold" fill="#e9ecef">API integration</text>
+        <text x="15" y="163" font-family="Arial" font-size="8" fill="#6c757d">#backend • High</text>
+        <rect x="15" y="170" width="50" height="6" rx="3" fill="#2d2d4a"/>
+        <rect x="15" y="170" width="25" height="6" rx="3" fill="url(#progressGrad)"/>
+        <text x="110" y="175" font-family="Arial" font-size="9" fill="#ffbd2e">50%</text>
+        
+        <rect x="10" y="195" width="140" height="50" rx="8" fill="#1a1a2e" stroke="#ffbd2e" stroke-width="1" opacity="0.8"/>
+        <text x="15" y="218" font-family="Arial" font-size="10" font-weight="bold" fill="#e9ecef">Code review #42</text>
+        <text x="15" y="233" font-family="Arial" font-size="8" fill="#6c757d">#review • Med</text>
+      </g>
+    </g>
+    <!-- Column 3: Review -->
+    <g transform="translate(140, -80)">
+      <rect x="0" y="0" width="160" height="240" rx="12" fill="#161625" stroke="#00d4aa" stroke-width="1"/>
+      <text x="80" y="25" font-family="Arial" font-size="13" font-weight="bold" fill="#00d4aa" text-anchor="middle">REVIEW</text>
+      <text x="80" y="45" font-family="Arial" font-size="11" fill="#6c757d" text-anchor="middle">2 tasks</text>
+      <g>
+        <rect x="10" y="55" width="140" height="50" rx="8" fill="#1a1a2e" stroke="#00d4aa" stroke-width="1"/>
+        <text x="15" y="78" font-family="Arial" font-size="10" font-weight="bold" fill="#e9ecef">UI/UX improvements</text>
+        <text x="15" y="93" font-family="Arial" font-size="8" fill="#6c757d">#design • Low</text>
+        
+        <rect x="10" y="110" width="140" height="50" rx="8" fill="#1a1a2e" stroke="#00d4aa" stroke-width="1"/>
+        <text x="15" y="133" font-family="Arial" font-size="10" font-weight="bold" fill="#e9ecef">Security audit</text>
+        <text x="15" y="148" font-family="Arial" font-size="8" fill="#6c757d">#security • High</text>
+      </g>
+    </g>
+    <!-- Column 4: Done -->
+    <g transform="translate(320, -80)">
+      <rect x="0" y="0" width="160" height="240" rx="12" fill="#161625" stroke="#00d4aa" stroke-width="1.5"/>
+      <text x="80" y="25" font-family="Arial" font-size="13" font-weight="bold" fill="#00d4aa" text-anchor="middle">DONE ✓</text>
+      <text x="80" y="45" font-family="Arial" font-size="11" fill="#6c757d" text-anchor="middle">8 tasks</text>
+      <g opacity="0.7">
+        <rect x="10" y="55" width="140" height="45" rx="8" fill="#1a1a2e" stroke="#00d4aa" stroke-width="1"/>
+        <text x="15" y="75" font-family="Arial" font-size="9" font-weight="bold" fill="#00d4aa">✓ Project setup</text>
+        <text x="15" y="90" font-family="Arial" font-size="8" fill="#6c757d">#init • Done</text>
+        
+        <rect x="10" y="105" width="140" height="45" rx="8" fill="#1a1a2e" stroke="#00d4aa" stroke-width="1"/>
+        <text x="15" y="125" font-family="Arial" font-size="9" font-weight="bold" fill="#00d4aa">✓ Docker config</text>
+        <text x="15" y="140" font-family="Arial" font-size="8" fill="#6c757d">#devops • Done</text>
+        
+        <rect x="10" y="155" width="140" height="45" rx="8" fill="#1a1a2e" stroke="#00d4aa" stroke-width="1"/>
+        <text x="15" y="175" font-family="Arial" font-size="9" font-weight="bold" fill="#00d4aa">✓ README docs</text>
+        <text x="15" y="190" font-family="Arial" font-size="8" fill="#6c757d">#docs • Done</text>
+        
+        <rect x="10" y="205" width="140" height="45" rx="8" fill="#1a1a2e" stroke="#00d4aa" stroke-width="1"/>
+        <text x="15" y="225" font-family="Arial" font-size="9" font-weight="bold" fill="#00d4aa">✓ + 5 more</text>
+        <text x="15" y="240" font-family="Arial" font-size="8" fill="#6c757d">Completed this sprint</text>
+      </g>
+    </g>
+  </g>
+  <!-- Floating elements -->
+  <g opacity="0.12">
+    <rect x="50" y="40" width="8" height="8" rx="2" fill="#00d4aa" transform="rotate(45 54 44)"/>
+    <circle cx="550" cy="60" r="3" fill="#e94560"/>
+    <rect x="80" y="280" width="6" height="6" rx="1" fill="#ffbd2e" transform="rotate(-30 83 283)"/>
+    <circle cx="520" cy="320" r="2" fill="#00d4aa"/>
+  </g>
+  <!-- Tech tags -->
+  <g transform="translate(300, 310)" opacity="0.6">
+    <rect x="-100" y="0" width="70" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="-65" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">Java</text>
+    <rect x="-20" y="0" width="100" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="30" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">Spring Boot</text>
+    <rect x="90" y="0" width="80" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="130" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">MongoDB</text>
+    <rect x="180" y="0" width="70" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="215" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">React</text>
+  </g>
+</svg>

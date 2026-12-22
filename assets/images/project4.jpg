@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d4aa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00ffcc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="chartGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e94560;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00d4aa;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="350" fill="url(#bg4)"/>
+  <!-- Dashboard grid background -->
+  <g opacity="0.03" stroke="#00d4aa" stroke-width="1">
+    <line x1="0" y1="40" x2="600" y2="40"/>
+    <line x1="0" y1="100" x2="600" y2="100"/>
+    <line x1="0" y1="160" x2="600" y2="160"/>
+    <line x1="0" y1="220" x2="600" y2="220"/>
+    <line x1="0" y1="280" x2="600" y2="280"/>
+    <line x1="80" y1="0" x2="80" y2="350"/>
+    <line x1="180" y1="0" x2="180" y2="350"/>
+    <line x1="280" y1="0" x2="280" y2="350"/>
+    <line x1="380" y1="0" x2="380" y2="350"/>
+    <line x1="480" y1="0" x2="480" y2="350"/>
+  </g>
+  <!-- Main dashboard window -->
+  <g transform="translate(300, 175)">
+    <!-- Sidebar -->
+    <rect x="-260" y="-150" width="60" height="300" rx="0 12 12 0" fill="#0f0f1a" stroke="#2d2d4a" stroke-width="1.5"/>
+    <g fill="#00d4aa" opacity="0.7">
+      <circle cx="-230" cy="-100" r="6"/>
+      <circle cx="-230" cy="-40" r="6"/>
+      <circle cx="-230" cy="20" r="6"/>
+      <circle cx="-230" cy="80" r="6"/>
+      <circle cx="-230" cy="140" r="6"/>
+    </g>
+    <!-- Main content area -->
+    <rect x="-200" y="-150" width="420" height="300" rx="12 0 0 12" fill="#161625" stroke="#2d2d4a" stroke-width="1.5"/>
+    <!-- Header -->
+    <rect x="-190" y="-140" width="400" height="50" rx="8" fill="#0f0f1a" opacity="0.8"/>
+    <text x="10" y="-108" font-family="Arial" font-size="16" font-weight="bold" fill="#00d4aa">Dashboard</text>
+    <text x="180" y="-108" font-family="Arial" font-size="12" fill="#6c757d">Sales Overview</text>
+    <!-- Stats cards -->
+    <g>
+      <rect x="-180" y="-80" width="120" height="70" rx="10" fill="#1a1a2e" stroke="#2d2d4a" stroke-width="1"/>
+      <text x="-120" y="-55" font-family="Arial" font-size="20" font-weight="bold" fill="#00d4aa" text-anchor="middle">$45.2K</text>
+      <text x="-120" y="-30" font-family="Arial" font-size="11" fill="#6c757d" text-anchor="middle">Total Revenue</text>
+      
+      <rect x="-50" y="-80" width="120" height="70" rx="10" fill="#1a1a2e" stroke="#2d2d4a" stroke-width="1"/>
+      <text x="10" y="-55" font-family="Arial" font-size="20" font-weight="bold" fill="#e94560" text-anchor="middle">1,234</text>
+      <text x="10" y="-30" font-family="Arial" font-size="11" fill="#6c757d" text-anchor="middle">Customers</text>
+      
+      <rect x="80" y="-80" width="120" height="70" rx="10" fill="#1a1a2e" stroke="#2d2d4a" stroke-width="1"/>
+      <text x="140" y="-55" font-family="Arial" font-size="20" font-weight="bold" fill="#ffbd2e" text-anchor="middle">98.5%</text>
+      <text x="140" y="-30" font-family="Arial" font-size="11" fill="#6c757d" text-anchor="middle">Retention</text>
+    </g>
+    <!-- Chart area -->
+    <rect x="-180" y="10" width="400" height="140" rx="10" fill="#0f0f1a" stroke="#2d2d4a" stroke-width="1"/>
+    <!-- Line chart -->
+    <polyline points="-160,120 -120,80 -80,100 -40,60 0,90 40,40 80,70 120,30 160,50" fill="none" stroke="url(#chartGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Chart dots -->
+    <g fill="url(#chartGrad)">
+      <circle cx="-160" cy="120" r="4"/>
+      <circle cx="-120" cy="80" r="4"/>
+      <circle cx="-80" cy="100" r="4"/>
+      <circle cx="-40" cy="60" r="4"/>
+      <circle cx="0" cy="90" r="4"/>
+      <circle cx="40" cy="40" r="4"/>
+      <circle cx="80" cy="70" r="4"/>
+      <circle cx="120" cy="30" r="4"/>
+      <circle cx="160" cy="50" r="4"/>
+    </g>
+    <!-- Area under curve -->
+    <polygon points="-160,140 -160,120 -120,80 -80,100 -40,60 0,90 40,40 80,70 120,30 160,50 160,140" fill="url(#chartGrad)" opacity="0.15"/>
+    <!-- X axis labels -->
+    <g font-family="Arial" font-size="10" fill="#6c757d">
+      <text x="-155" y="135" text-anchor="middle">Jan</text>
+      <text x="-115" y="135" text-anchor="middle">Feb</text>
+      <text x="-75" y="135" text-anchor="middle">Mar</text>
+      <text x="-35" y="135" text-anchor="middle">Apr</text>
+      <text x="5" y="135" text-anchor="middle">May</text>
+      <text x="45" y="135" text-anchor="middle">Jun</text>
+      <text x="85" y="135" text-anchor="middle">Jul</text>
+      <text x="125" y="135" text-anchor="middle">Aug</text>
+      <text x="165" y="135" text-anchor="middle">Sep</text>
+    </g>
+  </g>
+  <!-- Floating elements -->
+  <g opacity="0.12">
+    <rect x="30" y="40" width="6" height="6" rx="1" fill="#00d4aa" transform="rotate(45 33 43)"/>
+    <rect x="550" y="60" width="4" height="4" rx="1" fill="#e94560" transform="rotate(-30 552 62)"/>
+    <circle cx="50" cy="300" r="3" fill="#00d4aa"/>
+    <circle cx="550" cy="320" r="2" fill="#e94560"/>
+  </g>
+  <!-- Tech tags -->
+  <g transform="translate(300, 310)" opacity="0.6">
+    <rect x="-100" y="0" width="70" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="-65" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">C#</text>
+    <rect x="5" y="0" width="100" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="55" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">ASP.NET Core</text>
+    <rect x="115" y="0" width="80" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="155" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">SQL Server</text>
+    <rect x="205" y="0" width="90" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="250" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">Chart.js</text>
+  </g>
+</svg>

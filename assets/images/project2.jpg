@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d4aa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00ffcc;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#00d4aa;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#00d4aa;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="350" fill="url(#bg2)"/>
+  <!-- Circuit/neural network background -->
+  <g stroke="#00d4aa" stroke-width="1" opacity="0.08">
+    <line x1="50" y1="175" x2="550" y2="175"/>
+    <line x1="300" y1="50" x2="300" y2="300"/>
+    <circle cx="150" cy="175" r="40" fill="none"/>
+    <circle cx="450" cy="175" r="40" fill="none"/>
+    <line x1="150" y1="175" x2="190" y2="175"/>
+    <line x1="410" y1="175" x2="450" y2="175"/>
+  </g>
+  <!-- Neural network nodes -->
+  <g fill="#00d4aa" opacity="0.6">
+    <circle cx="150" cy="175" r="8"/>
+    <circle cx="450" cy="175" r="8"/>
+    <circle cx="300" cy="100" r="6"/>
+    <circle cx="300" cy="250" r="6"/>
+    <circle cx="200" cy="80" r="5"/>
+    <circle cx="400" cy="280" r="5"/>
+  </g>
+  <!-- Connections -->
+  <g stroke="#00d4aa" stroke-width="1.5" opacity="0.4">
+    <line x1="150" y1="175" x2="300" y2="100"/>
+    <line x1="150" y1="175" x2="300" y2="250"/>
+    <line x1="300" y1="100" x2="450" y2="175"/>
+    <line x1="300" y1="250" x2="450" y2="175"/>
+    <line x1="150" y1="175" x2="200" y2="80"/>
+    <line x1="450" y1="175" x2="400" y2="280"/>
+  </g>
+  <!-- Main laptop/device illustration -->
+  <g transform="translate(300, 175)">
+    <!-- Screen -->
+    <rect x="-120" y="-100" width="240" height="160" rx="8" fill="#0a0a1a" stroke="url(#accent2)" stroke-width="2"/>
+    <rect x="-110" y="-90" width="220" height="140" rx="4" fill="#0f0f1a"/>
+    <!-- Video player UI -->
+    <rect x="-100" y="-80" width="200" height="100" rx="4" fill="#1a1a2e"/>
+    <polygon points="-20,-30 20,0 -20,30" fill="url(#accent2)"/>
+    <!-- Progress bar -->
+    <rect x="-90" y="30" width="180" height="6" rx="3" fill="#0a0a1a"/>
+    <rect x="-90" y="30" width="120" height="6" rx="3" fill="url(#accent2)"/>
+    <!-- Keyboard base -->
+    <rect x="-140" y="65" width="280" height="40" rx="6" fill="#16213e" opacity="0.8"/>
+    <g fill="#00d4aa" opacity="0.3">
+      <rect x="-120" y="75" width="20" height="20" rx="3"/>
+      <rect x="-90" y="75" width="20" height="20" rx="3"/>
+      <rect x="-60" y="75" width="20" height="20" rx="3"/>
+      <rect x="60" y="75" width="80" height="20" rx="3"/>
+      <rect x="-30" y="75" width="80" height="20" rx="3"/>
+      <rect x="160" y="75" width="20" height="20" rx="3"/>
+      <rect x="190" y="75" width="20" height="20" rx="3"/>
+    </g>
+  </g>
+  <!-- Floating elements -->
+  <g opacity="0.12">
+    <circle cx="80" cy="60" r="4" fill="#00d4aa"/>
+    <circle cx="520" cy="50" r="3" fill="#00ffcc"/>
+    <circle cx="100" cy="300" r="5" fill="#00d4aa"/>
+    <circle cx="500" cy="320" r="2" fill="#00ffcc"/>
+  </g>
+  <!-- Tech tags -->
+  <g transform="translate(300, 310)" opacity="0.6">
+    <rect x="-100" y="0" width="75" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="-62.5" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">Django</text>
+    <rect x="25" y="0" width="90" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="70" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">PostgreSQL</text>
+    <rect x="120" y="0" width="90" height="28" rx="14" fill="#ffffff" opacity="0.1" stroke="#ffffff" stroke-width="0.5"/>
+    <text x="165" y="19" font-family="Arial" font-size="11" fill="#ffffff" text-anchor="middle">Video Lessons</text>
+  </g>
+</svg>
